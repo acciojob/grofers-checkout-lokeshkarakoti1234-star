@@ -16,11 +16,10 @@ const getSum = () => {
 
     cell.colSpan = 2;
     cell.textContent = "Total Price: " + total;
-    cell.classList.add("total");
 
     row.appendChild(cell);
 
-    document.querySelector("#groceryTable tbody").appendChild(row);
+    document.querySelector("table").appendChild(row);
 
 };
 
